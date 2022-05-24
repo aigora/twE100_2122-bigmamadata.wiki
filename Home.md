@@ -36,7 +36,7 @@ deteccion de los limites de movimiento de las piezas, por ejemplo si el rey esta
 
 **int b_total_mov_validos()**
 
-Una simple funcion para contar el numero de movimientos validos totales de las blancas, hay otra función que hace lo mismo para las negras
+Una simple funcion para contar el numero de movimientos validos totales de cualquier pieza blanca, hay otra función que hace lo mismo para las negras
 
 **int rn_enjake2(struct COORDENADAS Curr)**
 
