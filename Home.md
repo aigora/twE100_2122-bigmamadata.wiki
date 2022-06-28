@@ -1,25 +1,21 @@
 Welcome to the twE100_2122-bigmamadata wiki!
 
-Nuestro programa es un ajedrez de 1v1
+1. Tutorial de juego:
+
+Después de seleccionar los nombres y asignar los colores de las piezas comienza el juego. Para mover pieza hay que escribir el numero de la columna y luego la fila, seleccionando una casilla y luego se escribe la posición final,(EJ: " 6.1 a 5.1") hay que escribirlo de esa forma precisa para que el programa lo lea. A partir de aquí se jugaría de forma normal.
 
 
 
-Nuestro objetivo inicial era crear algo mas que un ajedrez ya , queriamos implementar un torneo un modo contra reloj y un menu de pausa.
-
-pero tras hacer el menu con un esta seleccion de posibilidades, parecia inmposible para nuestro nivel de habilidad incorporarlas al ajedez, mayormente por los problemas encontrados con el guardado de partida. Aun asi el menu cuenta con un modo torneo donde los contrincantes se escogen de forma aleatoria.
-
-Al final no hemos sabido integrar el ajedrez al menu, pero la buena noticia es que el ajedrez funciona.
-
-El programa de ajedrez principal funciona le la siguiente forma:
-
-Nada mas lanzar el codigo se piden las coordenadas para mover la primera pieza, sinedo las blancas las mayusculas y las negras las minusculas, para moverla hay que escribir el numero de la colubna y luego la fila, seleccionando una casilla y luego se escribe la posicion final,(EJ: " 6.1 a 5.1") hay que escribirlo de esa forma precisa para que el programa lo lea. A partir de aqui se jugaria de forma normal.
 
 
-
-FUNCIONES:
+2. FUNCIONES:
 
 Nuestro código consta de un gran numero de funciones con complejas funcionalidades, aqui os voy ha explicar una a una su proposito.
 
+(aqui explica las tullas pablo)
+
+**void mainchess()**
+Esta función es la principal para el juego del ajedrez, todas las funciones que trabajan para el funcionamiento de el juego serán ejecutadas en esta. Donde se imprime la tabla, se organizan los turnos y se compraba el estado de la partida.
 
 **void tabla();**
 
@@ -67,12 +63,21 @@ si el rey no esta en jake pero no tiene movimientos disponibles se declara rey a
 La promoción de los peones. (sinceramente mucho mas simple de hacer que lo anticipado). Buscamos peones en la ultima fila respecto a nuestro color y si el carácter coincide un switch case basta para reescribir su tipo de pieza, y como los movimientos se detectan según el carácter de la casilla seleccionada ,no hay que hacer nasa especial.
 
 
-FICHEROS
 
-el uso de ficheros en este trabajo tenia com objetivo poder guardar una partida para continuar mas tarde, o guardar los resultados de un torneo.
+3. HEATHERS:
 
-AL final solo hemos conseguido  guardar el estado inicial de la tabla.( ver en el apartado de guardado.c  de nuestro github)
+** funciones.h**
 
+Agrupa todas las funciones mencionadas anteriormente. 
+
+
+4. FICHEROS:
+
+**guardado.txt**
+
+Este fichero funciona para el guardado de la partida. Incluirá el estado  de la partida en el que se ejecute el guardado.
+
+(aqui pablo pon los tullos)
 
 
 
