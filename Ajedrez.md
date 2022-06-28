@@ -6,6 +6,8 @@ Después de seleccionar los nombres y asignar los colores de las piezas comienza
 
 
 
+***
+
 
 
 2. FUNCIONES:
