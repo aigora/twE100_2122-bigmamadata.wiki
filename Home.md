@@ -15,6 +15,7 @@ Nuestro código consta de un gran numero de funciones con complejas funcionalida
 (aqui explica las tullas pablo)
 
 **void mainchess()**
+
 Esta función es la principal para el juego del ajedrez, todas las funciones que trabajan para el funcionamiento de el juego serán ejecutadas en esta. Donde se imprime la tabla, se organizan los turnos y se compraba el estado de la partida.
 
 **void tabla();**
