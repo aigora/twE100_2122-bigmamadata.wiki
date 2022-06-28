@@ -66,13 +66,13 @@ si el rey no esta en jake pero no tiene movimientos disponibles se declara rey a
 La promoción de los peones. (sinceramente mucho mas simple de hacer que lo anticipado). Buscamos peones en la ultima fila respecto a nuestro color y si el carácter coincide un switch case basta para reescribir su tipo de pieza, y como los movimientos se detectan según el carácter de la casilla seleccionada ,no hay que hacer nasa especial.
 
 
-
+***
 3. HEATHERS:
 
 ** funciones.h**
 
 Agrupa todas las funciones mencionadas anteriormente. 
-
+***
 
 4. FICHEROS:
 
