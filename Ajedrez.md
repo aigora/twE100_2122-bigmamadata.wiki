@@ -2,7 +2,7 @@ Welcome to the twE100_2122-bigmamadata wiki!
 
 1. Tutorial de juego:
 
-Después de seleccionar los nombres y asignar los colores de las piezas comienza el juego. Para mover pieza hay que escribir el numero de la columna y luego la fila, seleccionando una casilla y luego se escribe la posición final,(EJ: " 6.1 a 5.1") hay que escribirlo de esa forma precisa para que el programa lo lea. A partir de aquí se jugaría de forma normal. Si se desea tomar un descanso o realizar una pausa basta con introducir "10".
+Después de seleccionar los nombres y asignar los colores de las piezas comienza el juego. Para mover pieza hay que escribir el numero de la fila y luego la colubna, seleccionando una casilla y luego se escribe la posición final,(EJ: " 6.1 a 5.1") hay que escribirlo de esa forma precisa para que el programa lo lea. A partir de aquí se jugaría de forma normal. Si se desea tomar un descanso o realizar una pausa basta con introducir "10".
 
 
 
